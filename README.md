@@ -1,7 +1,7 @@
 # Homelab VLAN
 
 ### Proxmox
-- vmbr0 (LAN) -> VLAN Aware
+- vmbr0 (LAN) -> VLAN Aware.
 
 ### Managed Switch
 
@@ -10,5 +10,6 @@
 <img width="917" height="777" alt="image" src="https://github.com/user-attachments/assets/45876672-04fe-4786-8434-5e2814216bb2" />
 
 ### pfSense
-- Create VLAN
-- Add interface to VLAN
+- Create VLAN.
+- Add interface to VLAN.
+- Play with firewall, allow all traffic first.
